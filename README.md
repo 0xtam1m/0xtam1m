@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me
 I'm a cybersecurity professional with over 5+ years of experience. Specializing in Identity and access management. I also support fellow cybersecurity professionals.
 
 
